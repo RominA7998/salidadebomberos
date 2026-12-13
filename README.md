@@ -70,7 +70,7 @@ La base actual se encuentra en `app/Legacy/data/salidadebomberos.sqlite`. Para c
 
 ## Documentación académica
 
-La carpeta `docs/` contiene problema, MVP, historias de usuario, modelo de datos, arquitectura, backlog, pruebas, roles, uso de IA y guía de defensa. Completar los nombres, fechas, responsables y resultados pendientes con los datos reales del equipo.
+La carpeta `docs/` contiene problema, MVP, historias de usuario, modelo de datos, arquitectura, backlog, pruebas, roles, uso de IA y guía de defensa. 
 
 ## Seguridad
 
