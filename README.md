@@ -1,6 +1,6 @@
 # SalidadeBomberos 2026 — CodeIgniter 4
 
-Aplicación web de alertas y evacuación para un cuartel de bomberos. Esta versión utiliza **CodeIgniter 4 como framework principal**, conserva la identidad visual y mantiene los flujos de la aplicación original.
+Aplicación web de alertas y evacuación para un cuartel de bomberos. Esta versión utiliza **CodeIgniter 4 como framework principal**, conserva la identidad visual y mantiene los flujos de la aplicación original. Trabajo práctico de primer año de la Tecnicatura Superior en Ciencias de Datos e Inteligencia Artificial (ISFDyT N° 57).
 
 ## Requisitos
 
