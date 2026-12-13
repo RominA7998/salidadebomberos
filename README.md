@@ -39,7 +39,7 @@ En XAMPP, el DocumentRoot debe apuntar a la carpeta `public/`, no a la raíz del
 - API de alertas: `/api.php?recurso=alertas`
 - API de contactos: `/api.php?recurso=contactos`
 
-La credencial inicial es `admin / Bomberos2026!`. Debe cambiarse en el primer ingreso.
+La credencial inicial del administrador la entrega el equipo al momento de la instalación y debe cambiarse en el primer ingreso. 
 
 ## Estructura de la migración
 
