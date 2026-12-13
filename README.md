@@ -66,7 +66,7 @@ docs/                        # entregables del proyecto integrador
 
 ## Base de datos
 
-La base actual se encuentra en `app/Legacy/data/salidadebomberos.sqlite`. Para conservar usuarios y alertas, hacer una copia de este archivo antes de actualizar el proyecto. No debe exponerse públicamente: la aplicación pública sólo debe apuntar al directorio `public/`.
+La base actual se encuentra en `app/Legacy/data/salidadebomberos.sqlite`. Para conservar usuarios y alertas, hacer una copia de este archivo antes de actualizar el proyecto. No debe exponerse públicamente: la aplicación pública sólo debe apuntar al directorio `public/`. El repositorio incluye una base de datos de prueba con datos ficticios, solo con fines demostrativos.
 
 ## Documentación académica
 
